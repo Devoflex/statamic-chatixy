@@ -1,0 +1,53 @@
+{
+    "name": "chatixy/statamic-chatixy",
+    "description": "Chatixy AI chat widget for Statamic - paste your widget key, the loader is added to every front-end page.",
+    "type": "statamic-addon",
+    "license": "MIT",
+    "keywords": [
+        "chatixy",
+        "chat",
+        "ai-chat",
+        "live-chat",
+        "widget",
+        "customer-support",
+        "statamic",
+        "statamic-addon"
+    ],
+    "homepage": "https://chatixy.com/integrations/statamic",
+    "authors": [
+        {
+            "name": "Chatixy",
+            "homepage": "https://chatixy.com"
+        }
+    ],
+    "support": {
+        "email": "support@chatixy.com",
+        "issues": "https://chatixy.com/support"
+    },
+    "require": {
+        "php": "^8.3",
+        "statamic/cms": "^6.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Chatixy\\AiChat\\": "src"
+        }
+    },
+    "extra": {
+        "statamic": {
+            "name": "Chatixy AI Chat",
+            "description": "Adds the Chatixy AI chat widget to every front-end page.",
+            "url": "https://chatixy.com/integrations/statamic"
+        },
+        "laravel": {
+            "providers": [
+                "Chatixy\\AiChat\\ServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
