@@ -1,6 +1,6 @@
 {
     "name": "chatixy/statamic-chatixy",
-    "description": "Chatixy AI chat widget for Statamic - paste your widget key, the loader is added to every front-end page.",
+    "description": "Chatixy AI support agent for Statamic - paste your widget key, the loader is added to every front-end page.",
     "type": "statamic-addon",
     "license": "MIT",
     "keywords": [
@@ -35,8 +35,8 @@
     },
     "extra": {
         "statamic": {
-            "name": "Chatixy AI Chat",
-            "description": "Adds the Chatixy AI chat widget to every front-end page.",
+            "name": "Chatixy AI Support Agent",
+            "description": "Adds the Chatixy AI support agent to every front-end page.",
             "url": "https://chatixy.com/integrations/statamic"
         },
         "laravel": {

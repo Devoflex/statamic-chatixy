@@ -115,14 +115,14 @@ final class InjectChatixy
 
         // The Control Panel is not the site. `statamic.web` should not be on CP
         // routes at all, but an addon or a custom route can widen a group, and a
-        // chat widget inside the CP would be both wrong and confusing.
+        // support agent inside the CP would be both wrong and confusing.
         if (Statamic::isCpRoute()) {
             return false;
         }
 
         // Live Preview renders the real front end through a Statamic token
         // (Statamic\Tokens\Handlers\LivePreview), so it DOES reach this
-        // middleware. Booting a chat widget inside the CP's preview iframe would
+        // middleware. Booting a support agent inside the CP's preview iframe would
         // fire real visitor sessions at the merchant's own editors, so any
         // token-bearing request is skipped.
         //
@@ -143,9 +143,9 @@ final class InjectChatixy
      * The addon's own on/off toggle, from the CP settings screen.
      *
      * Defaults to true: the addon is inert without a key, so the key is the real
-     * gate and the toggle exists only to switch a configured widget off without
-     * losing the key. Statamic writes no settings YAML until the first save, so
-     * a freshly installed addon reads null here.
+     * gate and the toggle exists only to switch a configured support agent off
+     * without losing the key. Statamic writes no settings YAML until the first
+     * save, so a freshly installed addon reads null here.
      */
     private function isEnabled(): bool
     {

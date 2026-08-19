@@ -1,7 +1,7 @@
-# Chatixy AI Chat - Statamic addon
+# Chatixy AI Support Agent - Statamic addon
 
-Adds the [Chatixy](https://chatixy.com) AI chat widget to every front-end page of
-a [Statamic](https://statamic.com) site. Install, paste your widget key, save.
+Adds the [Chatixy](https://chatixy.com) AI support agent to every front-end page
+of a [Statamic](https://statamic.com) site. Install, paste your widget key, save.
 No template edits, no `{{ ... }}` tag to place, no partial to include.
 
 ## Requirements
@@ -23,8 +23,8 @@ exists to avoid.
 composer require chatixy/statamic-chatixy
 ```
 
-Then open the Control Panel and go to **Tools -> Addons -> Chatixy AI Chat**.
-Paste the **Widget key** from your Chatixy dashboard and save.
+Then open the Control Panel and go to **Tools -> Addons -> Chatixy AI Support
+Agent**. Paste the **Widget key** from your Chatixy dashboard and save.
 
 The field accepts any of the three shapes the dashboard hands out:
 
@@ -79,10 +79,11 @@ By design, and unit tested:
 - **HTML with no `</body>`** - an AJAX fragment or partial has nowhere correct to
   put a script.
 - **The Control Panel**, and **Live Preview** (any request carrying a Statamic
-  token), so your editors never get a live visitor chat inside the preview
+  token), so your editors never get a live support agent inside the preview
   iframe.
 - **Redirects**, streamed responses and file downloads.
-- **A page that already carries the loader** - exactly one widget per page, ever.
+- **A page that already carries the loader** - exactly one support agent per
+  page, ever.
 
 ## Security: the origin is pinned
 

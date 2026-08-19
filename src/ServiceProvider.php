@@ -21,7 +21,7 @@ use Statamic\Events\AddonSettingsSaved;
 use Statamic\Providers\AddonServiceProvider;
 
 /**
- * Chatixy AI Chat - Statamic addon.
+ * Chatixy AI Support Agent - Statamic addon.
  *
  * NOTE ON THE NAMESPACE. This is `Chatixy\AiChat`, not the `Chatixy\Statamic`
  * you might expect from the sibling `Chatixy\Craft` port. Inside a namespace
@@ -89,7 +89,7 @@ class ServiceProvider extends AddonServiceProvider
                 'main' => [
                     'sections' => [
                         [
-                            'display' => 'Chatixy AI Chat',
+                            'display' => 'Chatixy AI Support Agent',
                             'instructions' => 'Paste the widget key from your Chatixy dashboard. '
                                 . 'The loader script is then added to every front-end page - no '
                                 . 'template edits, no theme cooperation.',
@@ -114,8 +114,8 @@ class ServiceProvider extends AddonServiceProvider
                                     'handle' => 'enabled',
                                     'field' => [
                                         'type' => 'toggle',
-                                        'display' => 'Enable the chat widget',
-                                        'instructions' => 'Switch the widget off without losing the key.',
+                                        'display' => 'Enable the support agent',
+                                        'instructions' => 'Switch the support agent off without losing the key.',
                                         'default' => true,
                                     ],
                                 ],
