@@ -12,8 +12,10 @@ No template edits, no `{{ ... }}` tag to place, no partial to include.
 | PHP | **8.3+** (Statamic 6's own floor) |
 | Licence | works on **Core** (the free tier) as well as Pro |
 
-Statamic 5 is **not** supported - it has no addon settings screen. See the
-[repo README](../README.md#why-statamic-6-only) for the reasoning.
+Statamic 5 is **not** supported: it has no addon settings screen, so there would
+be nowhere in the Control Panel to paste the widget key, and the alternative is
+asking you to hand-edit a YAML file - which is the template edit this addon
+exists to avoid.
 
 ## Install
 
